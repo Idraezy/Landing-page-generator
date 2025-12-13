@@ -173,6 +173,14 @@ export default function GeneratorForm({ config, onConfigChange, isDark = false }
                 design!
               </p>
             </div>
+            <footer className="w-full border-t border-gray-200 dark:border-gray-800">
+              <div className="py-4 text-center text-xs text-gray-500 dark:text-gray-400">
+               © {new Date().getFullYear()} Landing Page Generator.
+               <br /> All rights reserved. <br/>
+                Built with{" "}
+              <span className="text-green-500">💚</span> by Idraezy
+              </div>
+            </footer>
           </motion.div>
         </div>
       </motion.div>
