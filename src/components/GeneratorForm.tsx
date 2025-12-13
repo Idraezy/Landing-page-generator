@@ -488,7 +488,7 @@ export default function GeneratorForm({ config, onConfigChange }: GeneratorFormP
                   onClick={() => onConfigChange({ ...config, style: style.value })}
                   className={`w-full p-4 rounded-lg border-2 transition text-left ${
                     config.style === style.value
-                      ? 'border-blue-500 bg-blue-50 bg-[#0E1827] text-white'
+                      ? 'border-blue-500  text-white bg-[#0E1827]'
                       : isDark 
                         ? 'border-gray-700 hover:border-gray-600 ' 
                         : 'border-gray-200 hover:border-gray-300  '
